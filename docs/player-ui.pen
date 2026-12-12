@@ -1,0 +1,487 @@
+{
+  "version": "2.14",
+  "children": [
+    {
+      "type": "frame",
+      "id": "PMAub",
+      "x": 0,
+      "y": 0,
+      "name": "Html → Body",
+      "width": 390,
+      "fill": [
+        "#ffffffff",
+        "#fcf8f9ff"
+      ],
+      "layout": "vertical",
+      "children": [
+        {
+          "type": "frame",
+          "id": "R4i5a",
+          "name": "Main Content Canvas",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 24,
+          "padding": [
+            20,
+            20,
+            128,
+            20
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "VA5cM",
+              "name": "Game Status Header:margin",
+              "width": "fill_container",
+              "layout": "vertical",
+              "padding": [
+                16,
+                0,
+                0,
+                0
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "ixF2q",
+                  "name": "Game Status Header",
+                  "width": "fill_container",
+                  "gap": 82.18000030517578,
+                  "justifyContent": "space_between",
+                  "alignItems": "end",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "THLOA",
+                      "name": "Container",
+                      "layout": "vertical",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "Er0c1",
+                          "name": "Container",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "M76abT",
+                              "name": "Text",
+                              "fill": "#4d4732ff",
+                              "content": "CURRENT THEME LETTER",
+                              "lineHeight": 1.4285714285714286,
+                              "textAlignVertical": "middle",
+                              "fontFamily": "Space Grotesk",
+                              "fontSize": 14,
+                              "fontWeight": "700",
+                              "letterSpacing": -0.699999988079071
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "xzaFN",
+                          "name": "Background+Border+Shadow",
+                          "width": 96,
+                          "height": 96,
+                          "fill": "#ffd700ff",
+                          "stroke": "#1b1b1cff",
+                          "strokeWidth": 4,
+                          "strokeAlignment": "inner",
+                          "effect": {
+                            "type": "shadow",
+                            "shadowType": "outer",
+                            "color": "#1b1b1c",
+                            "offset": {
+                              "x": 4,
+                              "y": 4
+                            }
+                          },
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "Z1Xza",
+                              "name": "Container",
+                              "layout": "vertical",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "oEAya",
+                                  "name": "Text",
+                                  "fill": "#705e00ff",
+                                  "content": "A",
+                                  "lineHeight": 1,
+                                  "textAlignVertical": "middle",
+                                  "fontFamily": "Anton",
+                                  "fontSize": 48,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "iLWA1",
+                      "name": "Container",
+                      "layout": "vertical",
+                      "alignItems": "end",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "pIk87",
+                          "name": "Container",
+                          "layout": "vertical",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "y53w3",
+                              "name": "Text",
+                              "fill": "#4d4732ff",
+                              "content": "STATUS",
+                              "lineHeight": 1.4285714285714286,
+                              "textAlignVertical": "middle",
+                              "fontFamily": "Space Grotesk",
+                              "fontSize": 14,
+                              "fontWeight": "700",
+                              "letterSpacing": -0.699999988079071
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "eCccK",
+                          "name": "Background+Border+Shadow",
+                          "fill": "#fcf8f9ff",
+                          "stroke": "#1b1b1cff",
+                          "strokeWidth": 4,
+                          "strokeAlignment": "inner",
+                          "effect": {
+                            "type": "shadow",
+                            "shadowType": "outer",
+                            "color": "#1b1b1c",
+                            "offset": {
+                              "x": 4,
+                              "y": 4
+                            }
+                          },
+                          "gap": 7.989999771118164,
+                          "padding": [
+                            8,
+                            16
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "COzkK",
+                              "name": "Container",
+                              "layout": "vertical",
+                              "children": [
+                                {
+                                  "type": "path",
+                                  "id": "B50i3",
+                                  "name": "Icon",
+                                  "geometry": "M18.8 19.8l-4.2-4.15c-0.58333 0.18333-1.17083 0.32083-1.7625 0.4125-0.59167 0.09167-1.20417 0.1375-1.8375 0.1375-2.51667 0-4.75833-0.69583-6.725-2.0875-1.96667-1.39167-3.39167-3.19583-4.275-5.4125 0.35-0.88333 0.79167-1.70417 1.325-2.4625 0.53333-0.75833 1.14167-1.4375 1.825-2.0375l-2.75-2.8 1.4-1.4 18.4 18.4-1.4 1.4 0 0m-7.8-6.6c0.18333 0 0.35417-0.00833 0.5125-0.025 0.15833-0.01667 0.32917-0.05 0.5125-0.1l-5.4-5.4c-0.05 0.18333-0.08333 0.35417-0.1 0.5125-0.01667 0.15833-0.025 0.32917-0.025 0.5125 0 1.25 0.4375 2.3125 1.3125 3.1875 0.875 0.875 1.9375 1.3125 3.1875 1.3125l0 0m7.3 0.45l-3.175-3.15c0.11667-0.28333 0.20833-0.57083 0.275-0.8625 0.06667-0.29167 0.1-0.60417 0.1-0.9375 0-1.25-0.4375-2.3125-1.3125-3.1875-0.875-0.875-1.9375-1.3125-3.1875-1.3125-0.33333 0-0.64583 0.03333-0.9375 0.1-0.29167 0.06667-0.57917 0.16667-0.8625 0.3l-2.55-2.55c0.68333-0.28333 1.38333-0.49583 2.1-0.6375 0.71667-0.14167 1.46667-0.2125 2.25-0.2125 2.51667 0 4.75833 0.69583 6.725 2.0875 1.96667 1.39167 3.39167 3.19583 4.275 5.4125-0.38333 0.98333-0.8875 1.89583-1.5125 2.7375-0.625 0.84167-1.35417 1.57917-2.1875 2.2125l0 0m-4.625-4.6l-3-3c0.46667-0.08333 0.89583-0.04583 1.2875 0.1125 0.39167 0.15833 0.72917 0.3875 1.0125 0.6875 0.28333 0.3 0.4875 0.64583 0.6125 1.0375 0.125 0.39167 0.15417 0.77917 0.0875 1.1625l0 0",
+                                  "fill": "#ba1a1aff",
+                                  "width": 22,
+                                  "height": 19.799999237060547
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "P8QfZo",
+                              "name": "Container",
+                              "layout": "vertical",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "KKHmS",
+                                  "name": "Text",
+                                  "fill": "#1b1b1cff",
+                                  "content": "HIDDEN",
+                                  "lineHeight": 1.4285714285714286,
+                                  "textAlignVertical": "middle",
+                                  "fontFamily": "Space Grotesk",
+                                  "fontSize": 14,
+                                  "fontWeight": "700"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "SmfkQ",
+              "name": "Question Card (Contextual Hint)",
+              "clip": true,
+              "width": "fill_container",
+              "fill": "#fcf8f9ff",
+              "stroke": "#1b1b1cff",
+              "strokeWidth": 4,
+              "strokeAlignment": "inner",
+              "effect": {
+                "type": "shadow",
+                "shadowType": "outer",
+                "color": "#1b1b1c",
+                "offset": {
+                  "x": 8,
+                  "y": 8
+                }
+              },
+              "layout": "vertical",
+              "gap": 4,
+              "padding": 16,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "Jsk9D",
+                  "name": "Heading 2",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "AZWxF",
+                      "name": "Text",
+                      "fill": "#0041c9ff",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "CURRENT QUESTION",
+                      "lineHeight": 1.4285714285714286,
+                      "textAlignVertical": "middle",
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 14,
+                      "fontWeight": "700"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "fgTNA",
+                  "name": "Container",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "Lpidq",
+                      "name": "Text",
+                      "fill": "#1b1b1cff",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "「A」からはじまる、最強の\n武器といえば？",
+                      "lineHeight": 1.25,
+                      "textAlignVertical": "middle",
+                      "fontFamily": "WenQuanYi Zen Hei",
+                      "fontSize": 24,
+                      "fontWeight": "500"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "qUfdI",
+                  "layoutPosition": "absolute",
+                  "x": 270,
+                  "y": 4,
+                  "name": "Container",
+                  "opacity": 0.10000000149011612,
+                  "layout": "vertical",
+                  "padding": 8,
+                  "children": [
+                    {
+                      "type": "path",
+                      "id": "ZmC6l",
+                      "name": "Icon",
+                      "geometry": "M30 32.5c0.70833 0 1.32292-0.26042 1.84375-0.78125 0.52083-0.52083 0.78125-1.13542 0.78125-1.84375 0-0.70833-0.26042-1.32292-0.78125-1.84375-0.52083-0.52083-1.13542-0.78125-1.84375-0.78125-0.70833 0-1.32292 0.26042-1.84375 0.78125-0.52083 0.52083-0.78125 1.13542-0.78125 1.84375 0 0.70833 0.26042 1.32292 0.78125 1.84375 0.52083 0.52083 1.13542 0.78125 1.84375 0.78125l0 0m-1.875-8l3.75 0c0-1.20833 0.125-2.09375 0.375-2.65625 0.25-0.5625 0.83333-1.30208 1.75-2.21875 1.25-1.25 2.08333-2.26042 2.5-3.03125 0.41667-0.77083 0.625-1.67708 0.625-2.71875 0-1.875-0.65625-3.40625-1.96875-4.59375-1.3125-1.1875-3.03125-1.78125-5.15625-1.78125-1.70833 0-3.19792 0.47917-4.46875 1.4375-1.27083 0.95833-2.15625 2.22917-2.65625 3.8125l3.375 1.375c0.375-1.04167 0.88542-1.82292 1.53125-2.34375 0.64583-0.52083 1.38542-0.78125 2.21875-0.78125 1 0 1.8125 0.28125 2.4375 0.84375 0.625 0.5625 0.9375 1.32292 0.9375 2.28125 0 0.58333-0.16667 1.13542-0.5 1.65625-0.33333 0.52083-0.91667 1.17708-1.75 1.96875-1.375 1.20833-2.21875 2.15625-2.53125 2.84375-0.3125 0.6875-0.46875 1.98958-0.46875 3.90625l0 0m-13.125 15.5c-1.375 0-2.55208-0.48958-3.53125-1.46875-0.97917-0.97917-1.46875-2.15625-1.46875-3.53125l0-30c0-1.375 0.48958-2.55208 1.46875-3.53125 0.97917-0.97917 2.15625-1.46875 3.53125-1.46875l30 0c1.375 0 2.55208 0.48958 3.53125 1.46875 0.97917 0.97917 1.46875 2.15625 1.46875 3.53125l0 30c0 1.375-0.48958 2.55208-1.46875 3.53125-0.97917 0.97917-2.15625 1.46875-3.53125 1.46875l-30 0 0 0m0-5l30 0 0 0 0 0 0-30 0 0 0 0-30 0 0 0 0 0 0 30 0 0 0 0 0 0m-10 15c-1.375 0-2.55208-0.48958-3.53125-1.46875-0.97917-0.97917-1.46875-2.15625-1.46875-3.53125l0-35 5 0 0 35 0 0 0 0 35 0 0 5-35 0 0 0m10-45l0 0 0 0 0 0 0 30 0 0 0 0 0 0 0 0 0 0 0-30 0 0 0 0 0 0",
+                      "fill": "#1b1b1cff",
+                      "width": 50,
+                      "height": 50
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "V0r3W",
+              "name": "Large Input Field",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 8,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "TO0rm",
+                  "name": "Label",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "HPXY4",
+                      "name": "Text",
+                      "fill": "#4d4732ff",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "YOUR ANSWER",
+                      "lineHeight": 1.4285714285714286,
+                      "textAlignVertical": "middle",
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 14,
+                      "fontWeight": "700",
+                      "letterSpacing": 1.399999976158142
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "K9TEL",
+                  "name": "Textarea",
+                  "clip": true,
+                  "width": "fill_container",
+                  "fill": "#ffffffff",
+                  "stroke": "#1b1b1cff",
+                  "strokeWidth": 4,
+                  "strokeAlignment": "inner",
+                  "layout": "vertical",
+                  "padding": [
+                    24,
+                    24,
+                    116,
+                    24
+                  ],
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "T5r0Ef",
+                      "name": "Container",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "XqP65",
+                          "name": "Text",
+                          "fill": "#e5e2e3ff",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "TYPE HERE...",
+                          "lineHeight": 1.125,
+                          "textAlignVertical": "middle",
+                          "fontFamily": "Anton",
+                          "fontSize": 32,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "ltthF",
+              "name": "Action Button",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 16,
+              "padding": [
+                16,
+                0,
+                0,
+                0
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "NYhXO",
+                  "name": "Button",
+                  "width": "fill_container",
+                  "height": 80,
+                  "fill": "#ffd700ff",
+                  "stroke": "#1b1b1cff",
+                  "strokeWidth": 4,
+                  "strokeAlignment": "inner",
+                  "effect": {
+                    "type": "shadow",
+                    "shadowType": "outer",
+                    "color": "#1b1b1c",
+                    "offset": {
+                      "x": 4,
+                      "y": 4
+                    }
+                  },
+                  "gap": 16,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "DxDfH",
+                      "name": "Container",
+                      "layout": "vertical",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "Y7oky3",
+                          "name": "Text",
+                          "fill": "#705e00ff",
+                          "content": "OPEN",
+                          "lineHeight": 1.125,
+                          "textAlign": "center",
+                          "textAlignVertical": "middle",
+                          "fontFamily": "WenQuanYi Zen Hei",
+                          "fontSize": 32,
+                          "fontWeight": "500"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "kAxlE",
+                  "name": "Container",
+                  "opacity": 0.6000000238418579,
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "ii5pv",
+                      "name": "Text",
+                      "fill": "#4d4732ff",
+                      "content": "TAP TO SHOW YOUR ANSWER TO THE ROOM",
+                      "lineHeight": 1.4285714285714286,
+                      "textAlign": "center",
+                      "textAlignVertical": "middle",
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 14,
+                      "fontWeight": "700"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fileToken": "8a1b7e50-6acc-4591-8334-e09dc5247c01"
+}
